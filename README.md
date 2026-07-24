@@ -1,29 +1,33 @@
-# 🏠 MGM Ladies Hostel Management System
+# 🏠 MGM's Girls Hostel Management System
 
 <p align="center">
-  <h3 align="center">Web-Based Hostel Management System</h3>
+  <h3 align="center">A Modern Web-Based Hostel Information & Management System</h3>
   <p align="center">
-    A full-stack web application developed to simplify hostel administration and student management.
+    Developed to provide students with easy access to hostel information, facilities, rules, contact details, and online services.
   </p>
 </p>
 
 ---
 
-## 📖 About The Project
+# 📖 About The Project
 
-The **MGM Ladies Hostel Management System** is a web-based application developed to digitize and simplify hostel management. It enables efficient handling of student records, room allocation,user authentication, and administrative tasks through a secure and user-friendly interface.
+The **MGM's Girls Hostel Management System** is a web-based application designed to provide students with complete information about the hostel through an easy-to-use and responsive interface.
 
-The system reduces manual paperwork, improves data accuracy, and provides an organized way to manage hostel operations.
+The website helps students explore hostel facilities, understand hostel rules and regulations, learn about the management team, contact the administration, and submit ratings and reviews. It also includes a secure login system for users.
 
 ---
 
 # ✨ Features
 
-- 👩 Student Registration
-- 🔐 Secure Login & Authentication
-- 👤 Student Profile Management
-- 📞 Contact & Feedback Module
-- 🛡️ Admin Dashboard
+- 🏠 Attractive Home Page
+- 🔐 Student Login
+- 🏢 Hostel Facilities
+- 📋 Rules & Regulations
+- 👩‍💼 Team Information
+- ℹ️ About Hostel
+- 📞 Contact Page
+- ⭐ Rating & Review System
+- 📱 Responsive User Interface
 
 ---
 
@@ -45,43 +49,45 @@ The system reduces manual paperwork, improves data accuracy, and provides an org
 
 ---
 
-# 📂 Project Modules
+# 📂 Website Modules
 
 - 🏠 Home
 - 🔐 Login
-- 📝 Student Registration
-- 👤 Student Profile
+- 🏢 Facilities
+- 📋 Rules & Regulations
+- 👩‍💼 Team Section
+- ℹ️ About Us
 - 📞 Contact
-- 🛡️ Admin Panel
+- ⭐ Rate & Review
+
+---
+
+# 🎯 Project Objectives
+
+- Provide hostel information digitally.
+- Help students understand hostel facilities and policies.
+- Reduce dependency on manual enquiries.
+- Offer a simple and user-friendly interface.
+- Improve communication between students and hostel administration.
 
 ---
 
 # 📁 Project Structure
 
 ```text
-MGM-Ladies-Hostel-Management-System/
+MGM-Girls-Hostel/
 │
-├── CSS/
-├── JavaScript/
-├── Images/
-├── Database/
-├── Admin/
-├── Student/
-├── Login/
-├── Registration/
-├── Contact/
-├── index.php
+├── HTML Pages
+├── CSS Files
+├── JavaScript Files
+├── PHP Files
+├── Images
+├── Database
+├── Login Module
+├── Contact Module
+├── Rating Module
 └── README.md
 ```
-
----
-
-# 🎯 Objectives
-
-- Digitize hostel management processes.
-- Maintain student information securely.
-- Reduce paperwork and manual errors.
-- Improve communication between students and hostel administration.
 
 ---
 
@@ -96,42 +102,26 @@ git clone https://github.com/DurgaMundkar-web/MGM-Ladies-Hostel-Management-Syste
 ### Setup
 
 1. Install XAMPP.
-2. Move the project folder to the **htdocs** directory.
-3. Start **Apache** and **MySQL**.
-4. Import the database into **phpMyAdmin**.
-5. Open your browser and run:
+2. Copy the project folder into the **htdocs** directory.
+3. Start Apache and MySQL.
+4. Import the MySQL database using phpMyAdmin.
+5. Open the project in your browser.
 
 ```
-http://localhost/MGM-Ladies-Hostel-Management-System
+http://localhost/MGM-Girls-Hostel/
 ```
 
 ---
-
 # 📸 Screenshots
 
-> Add screenshots after uploading them to GitHub.
-
-Suggested screenshots:
-
-- 🏠 Home Page
-- 🔐 Login Page
-- 📝 Registration Page
-- 👤 Student Dashboard
-- 🛏️ Room Allocation
-- 📋 Attendance
-- 🛡️ Admin Dashboard
-
----
-
-# 🔮 Future Enhancements
-
-- 📧 Email Notifications
-- 📱 Mobile Responsive Dashboard
-- 💳 Online Fee Payment
-- 📊 Analytics Dashboard
-- 🔔 Push Notifications
-- 📅 Leave Management System
-- 📷 Student ID Upload
+<img width="1920" height="893" alt="Screenshot 2026-07-24 224228" src="https://github.com/user-attachments/assets/453498d9-1c03-4776-8c52-2976afc30e1e" />
+<img width="1920" height="917" alt="Screenshot 2026-07-24 224244" src="https://github.com/user-attachments/assets/fbce6fdc-5733-4256-bdad-754f957bd333" />
+<img width="1920" height="882" alt="Screenshot 2026-07-24 224254" src="https://github.com/user-attachments/assets/74019410-3563-46a3-b85a-9bd78fa66983" />
+<img width="1920" height="913" alt="Screenshot 2026-07-24 224303" src="https://github.com/user-attachments/assets/e7ed70e9-7fa8-4eae-954f-2722442399b7" />
+<img width="1920" height="914" alt="Screenshot 2026-07-24 224313" src="https://github.com/user-attachments/assets/90e3ac84-71bb-49b2-990f-08d947477f80" />
+<img width="1920" height="919" alt="Screenshot 2026-07-24 224333" src="https://github.com/user-attachments/assets/0f47fd6d-5286-489a-93ad-0acda7847fbd" />
+<img width="1920" height="910" alt="Screenshot 2026-07-24 224349" src="https://github.com/user-attachments/assets/f9b11cef-7e71-4a7c-a86c-400167605c37" />
+<img width="1920" height="917" alt="Screenshot 2026-07-24 224404" src="https://github.com/user-attachments/assets/540bc366-7149-45c5-8ac8-e34f4cef8a6c" />
 
 ---
 
@@ -139,13 +129,26 @@ Suggested screenshots:
 
 This project helped in understanding:
 
-- Full Stack Web Development
-- PHP & MySQL Integration
-- CRUD Operations
-- Authentication & Session Management
-- Database Design
 - Responsive Web Design
+- PHP & MySQL Integration
+- User Authentication
+- Database Connectivity
+- Frontend Development
+- Backend Development
 - Git & GitHub Version Control
+
+---
+
+# 🔮 Future Enhancements
+
+- Student Registration
+- Online Room Allocation
+- Hostel Notice Board
+- Complaint Management
+- Visitor Management
+- Online Leave Application
+- Email Notifications
+- Admin Dashboard
 
 ---
 
@@ -155,13 +158,13 @@ This project helped in understanding:
 
 **Third Year Computer Science Engineering Student**
 
-Interested in Full Stack Web Development, Database Management, and Building Real-World Web Applications.
+Interested in Full Stack Web Development, Database Management, and Building Real-World Applications.
 
 ---
 
 # 🤝 Contributing
 
-Contributions, suggestions, and improvements are welcome.
+Contributions are welcome.
 
 Feel free to fork this repository and submit a pull request.
 
@@ -169,7 +172,7 @@ Feel free to fork this repository and submit a pull request.
 
 # ⭐ Support
 
-If you found this project useful:
+If you found this project useful,
 
 ⭐ Star this repository
 
